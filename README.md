@@ -17,7 +17,7 @@ Telegram-бот для управления VA (Virtual Assistants) и мони�
 git clone <repository-url>
 cd blackhatsmm_bot
 ```
-
+СТАС
 2. Установите зависимости:
 ```bash
 pip install -r requirements.txt
